@@ -56,7 +56,7 @@ const Header = () => {
                         <li><a href="#projects" onClick={handleNavClick} onMouseEnter={playHoverSound}>Projects</a></li>
                         <li><a href="#contact" onClick={handleNavClick} onMouseEnter={playHoverSound}>Contact</a></li>
                         <li><a href="/blogs" className="blogs-btn" onClick={handleNavClick} onMouseEnter={playHoverSound}>Blogs</a></li>
-                        <li><a href="/Vijay Akash M - Resume.pdf" download className="resume-btn" onClick={handleNavClick} onMouseEnter={playHoverSound}>Resume</a></li>
+                        <li><a href="/Mathu-Resume.pdf" download className="resume-btn" onClick={handleNavClick} onMouseEnter={playHoverSound}>Resume</a></li>
                     </ul>
                 </nav>
             </div>

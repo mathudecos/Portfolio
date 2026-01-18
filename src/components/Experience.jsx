@@ -5,24 +5,9 @@ import './Experience.css';
 const experienceData = [
     {
         id: 1,
-        company: 'Publicis Sapient',
-        role: 'Sr. Associate Technology L1',
-        period: 'Nov 2025 - Present',
-        location: 'Bangalore, Karnataka',
-        type: 'Full-time',
-        description: [
-            'Contributed to the development of enterprise-scale applications using modern cloud-native architectures.',
-            'Implemented microservices-based solutions with a focus on scalability and performance.',
-            'Collaborated with cross-functional teams to deliver high-quality solutions for global clients.',
-            'Participated in technical design reviews and code reviews.',
-            'Applied best practices in DevOps, CI/CD, and agile methodologies.'
-        ]
-    },
-    {
-        id: 2,
         company: 'Decos Software Development Pvt. Ltd.',
         role: 'Software Engineer',
-        period: 'Jan 2024 - Nov 2025',
+        period: 'Jan 2026 - present',
         location: 'Pune, Maharashtra',
         type: 'Full-time',
         description: [
@@ -34,10 +19,10 @@ const experienceData = [
         ]
     },
     {
-        id: 3,
+        id: 2,
         company: 'Decos Software Development Pvt. Ltd.',
         role: 'Assoc. Software Engineer',
-        period: 'Aug 2022 – Dec 2023',
+        period: 'Aug 2023 – Dec 2025',
         location: 'Pune, Maharashtra',
         type: 'Full-time',
         description: [
@@ -48,20 +33,6 @@ const experienceData = [
             'Supported backend optimization, debugging, and unit testing.'
         ]
     },
-    {
-        id: 4,
-        company: 'Ask Technology',
-        role: 'Software Programmer',
-        period: 'May 2022 – Aug 2022',
-        location: 'Chennai, Tamil Nadu',
-        type: 'Intern',
-        description: [
-            'Assisted in backend software development using C# and .NET.',
-            'Conducted manual testing of core functionalities.',
-            'Prepared test case documentation and collaborated with developers.',
-            'Supported debugging and performance optimization activities.'
-        ]
-    }
 ];
 
 const Experience = () => {

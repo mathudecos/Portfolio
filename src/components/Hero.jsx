@@ -6,7 +6,7 @@ import { playHoverSound, playClickSound } from '../utils/soundEffects';
 const roles = ["Software Engineer", "Fullstack Developer"];
 
 const Hero = () => {
-    const fullName = "Vijay Akash M";
+    const fullName = "Mathusuthanan A";
 
     const [displayedName, setDisplayedName] = useState("");
     const [displayedRole, setDisplayedRole] = useState("");
@@ -81,12 +81,12 @@ const Hero = () => {
                         <span className="cursor">|</span>
                     </p>
                     <p className="hero-description">
-                        Results-driven Software Engineer with 4 years of experience in designing, developing, and delivering scalable software solutions.
+                        Results-driven Software Engineer with 3 years of experience in designing, developing, and delivering scalable software solutions.
                         Specializing in .NET, Angular, and Azure.
                     </p>
                     <div className="hero-buttons">
                         <a href="#projects" className="btn btn-primary" onMouseEnter={playHoverSound} onClick={playClickSound}>View Work</a>
-                        <a href="/Vijay Akash M - Resume.pdf" download className="btn btn-outline" onMouseEnter={playHoverSound} onClick={playClickSound}>Download Resume</a>
+                        <a href="/Mathu-Resume.pdf" download className="btn btn-outline" onMouseEnter={playHoverSound} onClick={playClickSound}>Download Resume</a>
                     </div>
                 </div >
                 <motion.div

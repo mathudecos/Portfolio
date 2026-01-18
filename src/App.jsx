@@ -66,8 +66,8 @@ function App() {
               <Route path="/" element={
                 <div key={isInitialLoad ? 'loading' : 'loaded'}>
                   <SEO
-                    title="Vijay Akash M | Full Stack Developer"
-                    description="Portfolio of Vijay Akash M, a Full Stack Developer specializing in .NET, React, Angular, and Azure. Explore my projects, skills, and professional experience."
+                    title="Mathusuthanan A | Full Stack Developer"
+                    description="Portfolio of Mathusuthanan A, a Full Stack Developer specializing in .NET, React, Angular, and Azure. Explore my projects, skills, and professional experience."
                     url="/"
                     image="https://vijayakash.com/og-image.png"
                   />
@@ -87,8 +87,8 @@ function App() {
                 <Route index element={
                   <>
                     <SEO
-                      title="Blogs | Vijay Akash M"
-                      description="Read technical articles and insights from Vijay Akash M."
+                      title="Blogs | Mathusuthanan A"
+                      description="Read technical articles and insights from Mathusuthanan A."
                       url="/blogs"
                     />
                     <BlogList />

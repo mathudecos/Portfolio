@@ -88,13 +88,13 @@ const Contact = () => {
                         <div className="contact-details">
                             <div className="contact-item">
                                 <FaEnvelope className="icon" />
-                                <span>VijayAkash248@gmail.com</span>
+                                <span>Mathudecos@gmail.com</span>
                             </div>
                         </div>
                         <div className="social-links">
-                            <a href="https://github.com/vj-ak" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Github Profile" onMouseEnter={playHoverSound} onClick={playClickSound}><FaGithub /></a>
-                            <a href="https://www.linkedin.com/in/vj-ak" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="LinkedIn Profile" onMouseEnter={playHoverSound} onClick={playClickSound}><FaLinkedin /></a>
-                            <a href="https://x.com/x_vj_ak" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Twitter Profile" onMouseEnter={playHoverSound} onClick={playClickSound}><FaXTwitter /></a>
+                            <a href="https://github.com/mathudecos" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Github Profile" onMouseEnter={playHoverSound} onClick={playClickSound}><FaGithub /></a>
+                            <a href="www.linkedin.com/in/a-mathu" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="LinkedIn Profile" onMouseEnter={playHoverSound} onClick={playClickSound}><FaLinkedin /></a>
+                            {/* <a href="https://x.com/x_vj_ak" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Twitter Profile" onMouseEnter={playHoverSound} onClick={playClickSound}><FaXTwitter /></a> */}
                         </div>
                     </motion.div>
                     <motion.form

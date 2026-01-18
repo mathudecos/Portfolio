@@ -5,7 +5,7 @@ import PropTypes from 'prop-types';
 
 const CHECKLIST_ITEMS = [
     { id: 1, text: "Initializing Portfolio Protocol...", threshold: 0 },
-    { id: 2, text: "Fetching User Data: VJ-AK...", threshold: 30 },
+    { id: 2, text: "Fetching User Data: Mathu...", threshold: 30 },
     { id: 3, text: "Syncing Work Experience...", threshold: 60 },
     { id: 4, text: "Downloading Latest Resume...", threshold: 90 }
 ];

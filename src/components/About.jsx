@@ -25,7 +25,7 @@ const About = () => {
                         transition={{ duration: 0.5, delay: 0.2 }}
                     >
                         <p>
-                            I am a Results-driven Software Engineer with 4 years of experience in designing, developing, and delivering scalable software solutions.
+                            I am a Results-driven Software Engineer with 3 years of experience in designing, developing, and delivering scalable software solutions.
                             Proven track record of improving performance, enhancing system reliability, and contributing to high-impact projects.
                         </p>
                         <p>
@@ -48,7 +48,7 @@ const About = () => {
                         transition={{ duration: 0.5, delay: 0.4 }}
                     >
                         <div className="profile-image-container">
-                            <img src={profileImage} alt="Vijay Akash M" className="profile-image" />
+                            <img src={profileImage} alt="Mathusuthanan A" className="profile-image" />
                         </div>
 
                         <div className="code-display">
@@ -61,9 +61,9 @@ const About = () => {
                             <div className="code-content">
                                 <pre>
                                     {`const developer = {
-  name: 'Vijay Akash M',
-  role: 'Senior Associate Technology L1',
-  company: 'Publicis Sapient',
+  name: 'Mathusuthanan A',
+  role: 'Software Engineer',
+  company: 'Decos Software Development Pvt. Ltd.',
   skills: [
     'Angular', 'React', 
     'C# / .NET Core',
